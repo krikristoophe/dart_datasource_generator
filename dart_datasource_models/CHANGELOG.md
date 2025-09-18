@@ -34,3 +34,7 @@
 ## 0.0.9
 
 - Uppercase http methods
+
+## 1.0.0+1
+
+- Update dependencies

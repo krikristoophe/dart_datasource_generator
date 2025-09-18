@@ -51,7 +51,7 @@ class HttpResponse {
 
     try {
       body = utf8.decode(bytes);
-    } catch (e) {
+    } on Exception {
       body = '';
     }
 

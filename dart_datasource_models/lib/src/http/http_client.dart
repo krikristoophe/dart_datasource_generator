@@ -88,9 +88,8 @@ class HttpClient extends HttpClientBase {
 
   final http.Client _client = http.Client();
 
-  static final DartLogger _logger = DartLogger(
-    configuration: const DartLoggerConfiguration(
-      format: LogFormat.inline,
+  static const DartLogger _logger = DartLogger(
+    configuration: DartLoggerConfiguration(
       name: 'http_client',
     ),
   );

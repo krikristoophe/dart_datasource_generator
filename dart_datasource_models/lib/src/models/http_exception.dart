@@ -5,7 +5,7 @@ part 'http_exception.freezed.dart';
 
 /// Default http exceptions throws
 @freezed
-class HttpException with _$HttpException implements Exception {
+sealed class HttpException with _$HttpException implements Exception {
   /// Unknown status code
   const factory HttpException.unknown(
     HttpResponse response,

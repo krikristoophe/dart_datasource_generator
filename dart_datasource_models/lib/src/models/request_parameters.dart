@@ -4,7 +4,7 @@ part 'request_parameters.freezed.dart';
 
 /// Parameters sent to requests
 @Freezed()
-class RequestParameters with _$RequestParameters {
+sealed class RequestParameters with _$RequestParameters {
   ///
   const factory RequestParameters({
     /// body sent to request

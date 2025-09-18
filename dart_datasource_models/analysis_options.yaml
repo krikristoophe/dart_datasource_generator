@@ -1,13 +1,12 @@
-
 include: package:very_good_analysis/analysis_options.yaml
 
 # Uncomment the following section to specify additional rules.
 
 linter:
-  rules:
-    omit_local_variable_types: false
-    cascade_invocations: false
-
+    rules:
+        omit_local_variable_types: false
+        cascade_invocations: false
+        one_member_abstracts: false
 # analyzer:
 #   exclude:
 #     - path/to/excluded/files/**
