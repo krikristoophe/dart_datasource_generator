@@ -59,7 +59,7 @@ $generatedChildrenElements
     Element element,
     String datasourceName,
   ) {
-    final Iterable<DartObject> annotations = const TypeChecker.fromRuntime(
+    final Iterable<DartObject> annotations = const TypeChecker.typeNamed(
       DartGeneratorRequest,
     ).annotationsOf(
       element,

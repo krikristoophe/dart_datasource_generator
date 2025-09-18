@@ -33,6 +33,7 @@ void main() {
           path: '/todos/ids',
           endpoint: apiEndpoint,
           requestParameters: const RequestParameters(),
+          log: false,
         ),
       ).thenAnswer(
         (_) => Future.value(
@@ -226,6 +227,7 @@ void main() {
           path: '/todos/ids',
           endpoint: apiEndpoint,
           requestParameters: const RequestParameters(),
+          log: false,
         ),
       ).thenThrow(
         HttpException.internalServerError(

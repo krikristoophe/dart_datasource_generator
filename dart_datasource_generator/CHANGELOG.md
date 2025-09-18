@@ -29,3 +29,7 @@
 ### 0.0.5
 
 - Update models to provide http response headers
+
+## 1.0.2
+
+- Upgrade dependencies

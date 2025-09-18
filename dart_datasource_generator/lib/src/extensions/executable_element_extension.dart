@@ -5,24 +5,22 @@ extension ExecutableElementExtension on ExecutableElement {
   /// Returns the name of `this` qualified with the class name if it's a
   /// [MethodElement].
   String get qualifiedName {
-    if (this is FunctionElement) {
-      return name;
-    }
-
     if (this is MethodElement) {
-      return '${enclosingElement.name}.$name';
+      return '${enclosingElement?.name ?? '<unnamed>'}.$name';
     }
 
     if (this is ConstructorElement) {
       // Ignore the default constructor.
-      if (name.isEmpty) {
-        return '${enclosingElement.name}';
+      if (name?.isEmpty ?? true) {
+        return enclosingElement?.name ?? '<unnamed>';
       }
-      return '${enclosingElement.name}.$name';
+      return '${enclosingElement?.name ?? '<unnamed>'}.$name';
     }
 
-    throw UnsupportedError(
-      'Not sure how to support typeof $runtimeType',
-    );
+    return name ?? '<unnamed>';
+
+    // throw UnsupportedError(
+    //   'Not sure how to support typeof $runtimeType',
+    // );
   }
 }
