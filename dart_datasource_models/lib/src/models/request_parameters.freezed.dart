@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'request_parameters.dart';
@@ -9,6 +9,7 @@ part of 'request_parameters.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -30,16 +31,21 @@ $RequestParametersCopyWith<RequestParameters> get copyWith => _$RequestParameter
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RequestParameters&&const DeepCollectionEquality().equals(other.body, body)&&const DeepCollectionEquality().equals(other.headers, headers)&&const DeepCollectionEquality().equals(other.routeParams, routeParams)&&const DeepCollectionEquality().equals(other.queryParams, queryParams)&&(identical(other.endpointOverride, endpointOverride) || other.endpointOverride == endpointOverride));
+  final _this = this as RequestParameters;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RequestParameters&&const DeepCollectionEquality().equals(other.body, _this.body)&&const DeepCollectionEquality().equals(other.headers, _this.headers)&&const DeepCollectionEquality().equals(other.routeParams, _this.routeParams)&&const DeepCollectionEquality().equals(other.queryParams, _this.queryParams)&&(identical(other.endpointOverride, _this.endpointOverride) || other.endpointOverride == _this.endpointOverride));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(body),const DeepCollectionEquality().hash(headers),const DeepCollectionEquality().hash(routeParams),const DeepCollectionEquality().hash(queryParams),endpointOverride);
+int get hashCode {
+  final _this = this as RequestParameters;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.body),const DeepCollectionEquality().hash(_this.headers),const DeepCollectionEquality().hash(_this.routeParams),const DeepCollectionEquality().hash(_this.queryParams),_this.endpointOverride);
+}
 
 @override
 String toString() {
-  return 'RequestParameters(body: $body, headers: $headers, routeParams: $routeParams, queryParams: $queryParams, endpointOverride: $endpointOverride)';
+  final _this = this as RequestParameters;
+  return 'RequestParameters(body: ${_this.body}, headers: ${_this.headers}, routeParams: ${_this.routeParams}, queryParams: ${_this.queryParams}, endpointOverride: ${_this.endpointOverride})';
 }
 
 
@@ -68,7 +74,7 @@ class _$RequestParametersCopyWithImpl<$Res>
 /// Create a copy of RequestParameters
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? body = freezed,Object? headers = null,Object? routeParams = null,Object? queryParams = null,Object? endpointOverride = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RequestParameters(
 body: freezed == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
 as dynamic,headers: null == headers ? _self.headers : headers // ignore: cast_nullable_to_non_nullable
 as Map<String, String>,routeParams: null == routeParams ? _self.routeParams : routeParams // ignore: cast_nullable_to_non_nullable
@@ -209,7 +215,7 @@ return $default(_that.body,_that.headers,_that.routeParams,_that.queryParams,_th
 
 
 class _RequestParameters implements RequestParameters {
-  const _RequestParameters({this.body = '', final  Map<String, String> headers = const {}, final  Map<String, String> routeParams = const {}, final  Map<String, String> queryParams = const {}, this.endpointOverride}): _headers = headers,_routeParams = routeParams,_queryParams = queryParams;
+  const _RequestParameters({this.body = '',  Map<String, String> headers = const {},  Map<String, String> routeParams = const {},  Map<String, String> queryParams = const {}, this.endpointOverride}): _headers = headers,_routeParams = routeParams,_queryParams = queryParams;
   
 
 /// body sent to request
@@ -254,16 +260,18 @@ _$RequestParametersCopyWith<_RequestParameters> get copyWith => __$RequestParame
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RequestParameters&&const DeepCollectionEquality().equals(other.body, body)&&const DeepCollectionEquality().equals(other._headers, _headers)&&const DeepCollectionEquality().equals(other._routeParams, _routeParams)&&const DeepCollectionEquality().equals(other._queryParams, _queryParams)&&(identical(other.endpointOverride, endpointOverride) || other.endpointOverride == endpointOverride));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RequestParameters&&const DeepCollectionEquality().equals(other.body, body)&&const DeepCollectionEquality().equals(other.headers, _headers)&&const DeepCollectionEquality().equals(other.routeParams, _routeParams)&&const DeepCollectionEquality().equals(other.queryParams, _queryParams)&&(identical(other.endpointOverride, endpointOverride) || other.endpointOverride == endpointOverride));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(body),const DeepCollectionEquality().hash(_headers),const DeepCollectionEquality().hash(_routeParams),const DeepCollectionEquality().hash(_queryParams),endpointOverride);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(body),const DeepCollectionEquality().hash(_headers),const DeepCollectionEquality().hash(_routeParams),const DeepCollectionEquality().hash(_queryParams),endpointOverride);
+}
 
 @override
 String toString() {
-  return 'RequestParameters(body: $body, headers: $headers, routeParams: $routeParams, queryParams: $queryParams, endpointOverride: $endpointOverride)';
+    return 'RequestParameters(body: $body, headers: $headers, routeParams: $routeParams, queryParams: $queryParams, endpointOverride: $endpointOverride)';
 }
 
 

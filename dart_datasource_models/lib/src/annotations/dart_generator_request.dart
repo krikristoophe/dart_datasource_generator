@@ -4,7 +4,7 @@ import 'package:dart_datasource_models/src/models/http_exception.dart';
 /// Annotation for http request generator
 class DartGeneratorRequest {
   ///
-  const DartGeneratorRequest({
+  const new({
     required this.path,
     required this.method,
     this.authenticate = false,
@@ -29,8 +29,5 @@ class DartGeneratorRequest {
   final bool log;
 
   /// custom map of HttpException to another custom Exception
-  final Object? Function(
-    HttpException exception,
-  )?
-  mapException;
+  final Object? Function(HttpException exception)? mapException;
 }

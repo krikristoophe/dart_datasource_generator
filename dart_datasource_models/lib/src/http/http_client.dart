@@ -14,7 +14,7 @@ export 'package:http_parser/http_parser.dart' show MediaType;
 /// Base definition of HttpClient used to make requests
 abstract class HttpClientBase {
   ///
-  const HttpClientBase({
+  const new({
     this.defaultHeaders = const {},
     this.authInterceptor,
     this.persistentConnection = true,
@@ -55,9 +55,7 @@ abstract class HttpClientBase {
 
     if (params.queryParams.isNotEmpty) {
       final List<String> queries = params.queryParams.entries
-          .map(
-            (entry) => '${entry.key}=${entry.value}',
-          )
+          .map((entry) => '${entry.key}=${entry.value}')
           .toList();
       query = queries.join('&');
       query = '?$query';
@@ -67,9 +65,7 @@ abstract class HttpClientBase {
       encodedPath = encodedPath.replaceAll(':$key', value);
     });
 
-    return Uri.parse(
-      '$computedEndpoint$encodedPath$query',
-    );
+    return Uri.parse('$computedEndpoint$encodedPath$query');
   }
 
   /// method used to process http [response] before return
@@ -83,7 +79,7 @@ class HttpClient extends HttpClientBase {
   ///
   /// [client] defaults to a standard `http.Client`. Provide another one to
   /// plug an alternative transport, for example a `MockClient` in tests.
-  HttpClient({
+  new({
     super.defaultHeaders,
     super.authInterceptor,
     super.persistentConnection = true,
@@ -93,9 +89,7 @@ class HttpClient extends HttpClientBase {
   final http.Client _client;
 
   static const DartLogger _logger = DartLogger(
-    configuration: DartLoggerConfiguration(
-      name: 'http_client',
-    ),
+    configuration: DartLoggerConfiguration(name: 'http_client'),
   );
 
   /// Map HttpClient.buildUri to HttpClientBase.buildUri
@@ -103,11 +97,7 @@ class HttpClient extends HttpClientBase {
     required String endpoint,
     required String path,
     required RequestParameters params,
-  }) => HttpClientBase.buildUri(
-    endpoint: endpoint,
-    path: path,
-    params: params,
-  );
+  }) => HttpClientBase.buildUri(endpoint: endpoint, path: path, params: params);
 
   @override
   Future<HttpResponse> request({
@@ -132,15 +122,9 @@ class HttpClient extends HttpClientBase {
     late http.BaseRequest request;
 
     if (isMultipart) {
-      request = http.MultipartRequest(
-        method.name.toUpperCase(),
-        uri,
-      );
+      request = http.MultipartRequest(method.name.toUpperCase(), uri);
     } else {
-      request = http.Request(
-        method.name.toUpperCase(),
-        uri,
-      );
+      request = http.Request(method.name.toUpperCase(), uri);
     }
 
     request.persistentConnection = persistentConnection;
@@ -161,29 +145,25 @@ class HttpClient extends HttpClientBase {
         final Map<String, dynamic> body =
             requestParameters.body as Map<String, dynamic>;
 
-        body.forEach(
-          (key, value) {
-            if (value is http.MultipartFile) {
-              (request as http.MultipartRequest).files.add(value);
-            } else if (value is List) {
-              value.asMap().forEach((i, v) {
-                (request as http.MultipartRequest).fields.addAll({
-                  '$key[$i]': v.toString(),
-                });
+        body.forEach((key, value) {
+          if (value is http.MultipartFile) {
+            (request as http.MultipartRequest).files.add(value);
+          } else if (value is List) {
+            value.asMap().forEach((i, v) {
+              (request as http.MultipartRequest).fields.addAll({
+                '$key[$i]': v.toString(),
               });
-            } else {
-              (request as http.MultipartRequest).fields.addAll(
-                {key: value.toString()},
-              );
-            }
-          },
-        );
+            });
+          } else {
+            (request as http.MultipartRequest).fields.addAll({
+              key: value.toString(),
+            });
+          }
+        });
       } else {
         final dynamic body = requestParameters.body;
         final String runtimeType = body.runtimeType.toString();
-        throw Exception(
-          'body is not Map<String, dynamic> : $runtimeType',
-        );
+        throw Exception('body is not Map<String, dynamic> : $runtimeType');
       }
     } else {
       if (requestParameters.body is Map) {
@@ -192,10 +172,7 @@ class HttpClient extends HttpClientBase {
         body = json.encode(
           requestBody..removeWhere((key, value) => value == null),
         );
-        request.headers.putIfAbsent(
-          'content-type',
-          () => 'application/json',
-        );
+        request.headers.putIfAbsent('content-type', () => 'application/json');
       } else {
         body = requestParameters.body.toString();
       }
@@ -217,7 +194,7 @@ class HttpClient extends HttpClientBase {
       httpResponse,
     );
 
-    return processResponse(response);
+    return await processResponse(response);
   }
 
   @override

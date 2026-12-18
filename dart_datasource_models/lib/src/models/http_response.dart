@@ -6,7 +6,7 @@ import 'package:http/http.dart' as http;
 /// Http response returns by requests
 class HttpResponse {
   ///
-  const HttpResponse({
+  const new({
     required this.statusCode,
     required this.body,
     required this.bytes,
@@ -15,7 +15,7 @@ class HttpResponse {
 
   /// Create [HttpResponse] from String body
   /// encode [body] to bytes
-  factory HttpResponse.fromBody({
+  factory fromBody({
     required int statusCode,
     required String body,
     required Map<String, String> headers,

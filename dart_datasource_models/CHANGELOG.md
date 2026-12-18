@@ -47,4 +47,4 @@
 
 - Add optional `client` parameter to `HttpClient` to inject a custom `http.Client`
 - Upgrade dependencies
-- Raise minimum Dart SDK to 3.11
+- Raise minimum Dart SDK to 3.14

@@ -39,10 +39,7 @@ void main() {
       expect(received.headers['x-default'], 'default');
       expect(received.headers['x-request'], 'request');
       expect(received.headers['content-type'], 'application/json');
-      expect(
-        json.decode(receivedBody),
-        <String, dynamic>{'name': 'item'},
-      );
+      expect(json.decode(receivedBody), <String, dynamic>{'name': 'item'});
       expect(response.statusCode, 200);
       expect(response.body, '{"ok":true}');
     });

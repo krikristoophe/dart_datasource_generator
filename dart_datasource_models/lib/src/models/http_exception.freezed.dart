@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'http_exception.dart';
@@ -9,6 +9,7 @@ part of 'http_exception.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $HttpExceptionCopyWith<HttpException> get copyWith => _$HttpExceptionCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HttpException&&(identical(other.response, response) || other.response == response));
+  final _this = this as HttpException;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HttpException&&(identical(other.response, _this.response) || other.response == _this.response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+  final _this = this as HttpException;
+  return Object.hash(runtimeType,_this.response);
+}
 
 @override
 String toString() {
-  return 'HttpException(response: $response)';
+  final _this = this as HttpException;
+  return 'HttpException(response: ${_this.response})';
 }
 
 
@@ -269,16 +275,18 @@ _$UnknownCopyWith<_Unknown> get copyWith => __$UnknownCopyWithImpl<_Unknown>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Unknown&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Unknown&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.unknown(response: $response)';
+    return 'HttpException.unknown(response: $response)';
 }
 
 
@@ -335,16 +343,18 @@ _$BadRequestCopyWith<_BadRequest> get copyWith => __$BadRequestCopyWithImpl<_Bad
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BadRequest&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BadRequest&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.badRequest(response: $response)';
+    return 'HttpException.badRequest(response: $response)';
 }
 
 
@@ -401,16 +411,18 @@ _$UnauthorizedCopyWith<_Unauthorized> get copyWith => __$UnauthorizedCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Unauthorized&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Unauthorized&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.unauthorized(response: $response)';
+    return 'HttpException.unauthorized(response: $response)';
 }
 
 
@@ -467,16 +479,18 @@ _$ForbiddenCopyWith<_Forbidden> get copyWith => __$ForbiddenCopyWithImpl<_Forbid
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Forbidden&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Forbidden&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.forbidden(response: $response)';
+    return 'HttpException.forbidden(response: $response)';
 }
 
 
@@ -533,16 +547,18 @@ _$NotFoundCopyWith<_NotFound> get copyWith => __$NotFoundCopyWithImpl<_NotFound>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotFound&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotFound&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.notFound(response: $response)';
+    return 'HttpException.notFound(response: $response)';
 }
 
 
@@ -599,16 +615,18 @@ _$MethodNotAllowedCopyWith<_MethodNotAllowed> get copyWith => __$MethodNotAllowe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MethodNotAllowed&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MethodNotAllowed&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.methodNotAllowed(response: $response)';
+    return 'HttpException.methodNotAllowed(response: $response)';
 }
 
 
@@ -665,16 +683,18 @@ _$ConflictCopyWith<_Conflict> get copyWith => __$ConflictCopyWithImpl<_Conflict>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Conflict&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Conflict&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.conflict(response: $response)';
+    return 'HttpException.conflict(response: $response)';
 }
 
 
@@ -731,16 +751,18 @@ _$InternalServerErrorCopyWith<_InternalServerError> get copyWith => __$InternalS
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InternalServerError&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InternalServerError&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.internalServerError(response: $response)';
+    return 'HttpException.internalServerError(response: $response)';
 }
 
 
@@ -797,16 +819,18 @@ _$NotImplementedCopyWith<_NotImplemented> get copyWith => __$NotImplementedCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotImplemented&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotImplemented&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.notImplemeted(response: $response)';
+    return 'HttpException.notImplemeted(response: $response)';
 }
 
 
@@ -863,16 +887,18 @@ _$BadGatewayCopyWith<_BadGateway> get copyWith => __$BadGatewayCopyWithImpl<_Bad
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BadGateway&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BadGateway&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,response);
+int get hashCode {
+    return Object.hash(runtimeType,response);
+}
 
 @override
 String toString() {
-  return 'HttpException.badGateway(response: $response)';
+    return 'HttpException.badGateway(response: $response)';
 }
 
 

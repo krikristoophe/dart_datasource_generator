@@ -3,7 +3,7 @@ import 'package:dart_datasource_models/src/abstract_classes/environnement.dart';
 /// Common repository class
 abstract class RepositoryAbstractClass<RemoteDsType, LocalDsType> {
   ///
-  const RepositoryAbstractClass({
+  const new({
     required this.remote,
     required this.local,
     required this.environnement,

@@ -1,17 +1,13 @@
 /// Annotation for repository generation
 class DartGeneratorRepository<A, B> {
   ///
-  const DartGeneratorRepository();
+  const new();
 }
 
 /// Annotation for repository function generation
 class DartRepositoryFunction {
   ///
-  const DartRepositoryFunction({
-    required this.remote,
-    required this.local,
-    this.saveLocal,
-  });
+  const new({required this.remote, required this.local, this.saveLocal});
 
   /// remote function to fetch ressource
   final String remote;

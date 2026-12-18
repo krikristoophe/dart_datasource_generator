@@ -7,56 +7,37 @@ part 'http_exception.freezed.dart';
 @freezed
 sealed class HttpException with _$HttpException implements Exception {
   /// Unknown status code
-  const factory HttpException.unknown(
-    HttpResponse response,
-  ) = _Unknown;
+  const factory unknown(HttpResponse response) = _Unknown;
 
   // 4xx
   /// 400
-  const factory HttpException.badRequest(
-    HttpResponse response,
-  ) = _BadRequest;
+  const factory badRequest(HttpResponse response) = _BadRequest;
 
   /// 401
-  const factory HttpException.unauthorized(
-    HttpResponse response,
-  ) = _Unauthorized;
+  const factory unauthorized(HttpResponse response) = _Unauthorized;
 
   /// 403
-  const factory HttpException.forbidden(
-    HttpResponse response,
-  ) = _Forbidden;
+  const factory forbidden(HttpResponse response) = _Forbidden;
 
   /// 404
-  const factory HttpException.notFound(
-    HttpResponse response,
-  ) = _NotFound;
+  const factory notFound(HttpResponse response) = _NotFound;
 
   /// 405
-  const factory HttpException.methodNotAllowed(
-    HttpResponse response,
-  ) = _MethodNotAllowed;
+  const factory methodNotAllowed(HttpResponse response) = _MethodNotAllowed;
 
   /// 409
-  const factory HttpException.conflict(
-    HttpResponse response,
-  ) = _Conflict;
+  const factory conflict(HttpResponse response) = _Conflict;
 
   // 5xx
   /// 500
-  const factory HttpException.internalServerError(
-    HttpResponse response,
-  ) = _InternalServerError;
+  const factory internalServerError(HttpResponse response) =
+      _InternalServerError;
 
   /// 501
-  const factory HttpException.notImplemeted(
-    HttpResponse response,
-  ) = _NotImplemented;
+  const factory notImplemeted(HttpResponse response) = _NotImplemented;
 
   /// 502
-  const factory HttpException.badGateway(
-    HttpResponse response,
-  ) = _BadGateway;
+  const factory badGateway(HttpResponse response) = _BadGateway;
 
   /// Create HttpException from [response] statusCode
   static HttpException? fromResponse(HttpResponse response) {
