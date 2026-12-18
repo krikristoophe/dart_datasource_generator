@@ -1,7 +1,7 @@
 /// Template to generate dart exension
 class ExtensionTemplate {
   ///
-  const ExtensionTemplate({
+  const new({
     required this.name,
     required this.onProperty,
     this.children = const [],

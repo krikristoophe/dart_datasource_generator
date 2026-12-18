@@ -5,9 +5,7 @@ import 'package:source_gen/source_gen.dart';
 /// Builder for datasource generation
 Builder datasourceReporter(BuilderOptions options) {
   return PartBuilder(
-    [
-      RemoteDatasourceReporterGenerator(),
-    ],
+    [RemoteDatasourceReporterGenerator()],
     '.ddg.dart',
     header: '''
 // coverage:ignore-file

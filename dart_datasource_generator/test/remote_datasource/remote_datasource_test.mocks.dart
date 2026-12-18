@@ -40,22 +40,18 @@ class _FakeHttpResponse_0 extends _i1.SmartFake implements _i2.HttpResponse {
 /// See the documentation for Mockito's code generation for more information.
 class MockHttpClient extends _i1.Mock implements _i3.HttpClient {
   @override
-  Map<String, String> get defaultHeaders =>
-      (super.noSuchMethod(
-            Invocation.getter(#defaultHeaders),
-            returnValue: <String, String>{},
-            returnValueForMissingStub: <String, String>{},
-          )
-          as Map<String, String>);
+  Map<String, String> get defaultHeaders => (super.noSuchMethod(
+    Invocation.getter(#defaultHeaders),
+    returnValue: <String, String>{},
+    returnValueForMissingStub: <String, String>{},
+  ) as Map<String, String>);
 
   @override
-  bool get persistentConnection =>
-      (super.noSuchMethod(
-            Invocation.getter(#persistentConnection),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get persistentConnection => (super.noSuchMethod(
+    Invocation.getter(#persistentConnection),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
   _i4.Future<_i2.HttpResponse> request({
@@ -66,64 +62,61 @@ class MockHttpClient extends _i1.Mock implements _i3.HttpClient {
     bool? authenticate = false,
     bool? isMultipart = false,
     bool? log = true,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(#request, [], {
-              #method: method,
-              #path: path,
-              #endpoint: endpoint,
-              #requestParameters: requestParameters,
-              #authenticate: authenticate,
-              #isMultipart: isMultipart,
-              #log: log,
-            }),
-            returnValue: _i4.Future<_i2.HttpResponse>.value(
-              _FakeHttpResponse_0(
-                this,
-                Invocation.method(#request, [], {
-                  #method: method,
-                  #path: path,
-                  #endpoint: endpoint,
-                  #requestParameters: requestParameters,
-                  #authenticate: authenticate,
-                  #isMultipart: isMultipart,
-                  #log: log,
-                }),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpResponse>.value(
-              _FakeHttpResponse_0(
-                this,
-                Invocation.method(#request, [], {
-                  #method: method,
-                  #path: path,
-                  #endpoint: endpoint,
-                  #requestParameters: requestParameters,
-                  #authenticate: authenticate,
-                  #isMultipart: isMultipart,
-                  #log: log,
-                }),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpResponse>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#request, [], {
+      #method: method,
+      #path: path,
+      #endpoint: endpoint,
+      #requestParameters: requestParameters,
+      #authenticate: authenticate,
+      #isMultipart: isMultipart,
+      #log: log,
+    }),
+    returnValue: _i4.Future<_i2.HttpResponse>.value(
+      _FakeHttpResponse_0(
+        this,
+        Invocation.method(#request, [], {
+          #method: method,
+          #path: path,
+          #endpoint: endpoint,
+          #requestParameters: requestParameters,
+          #authenticate: authenticate,
+          #isMultipart: isMultipart,
+          #log: log,
+        }),
+      ),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpResponse>.value(
+      _FakeHttpResponse_0(
+        this,
+        Invocation.method(#request, [], {
+          #method: method,
+          #path: path,
+          #endpoint: endpoint,
+          #requestParameters: requestParameters,
+          #authenticate: authenticate,
+          #isMultipart: isMultipart,
+          #log: log,
+        }),
+      ),
+    ),
+  ) as _i4.Future<_i2.HttpResponse>);
 
   @override
   _i4.Future<_i2.HttpResponse> processResponse(_i2.HttpResponse? response) =>
       (super.noSuchMethod(
+        Invocation.method(#processResponse, [response]),
+        returnValue: _i4.Future<_i2.HttpResponse>.value(
+          _FakeHttpResponse_0(
+            this,
             Invocation.method(#processResponse, [response]),
-            returnValue: _i4.Future<_i2.HttpResponse>.value(
-              _FakeHttpResponse_0(
-                this,
-                Invocation.method(#processResponse, [response]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpResponse>.value(
-              _FakeHttpResponse_0(
-                this,
-                Invocation.method(#processResponse, [response]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpResponse>);
+          ),
+        ),
+        returnValueForMissingStub: _i4.Future<_i2.HttpResponse>.value(
+          _FakeHttpResponse_0(
+            this,
+            Invocation.method(#processResponse, [response]),
+          ),
+        ),
+      ) as _i4.Future<_i2.HttpResponse>);
 }
