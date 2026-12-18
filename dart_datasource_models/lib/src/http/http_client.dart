@@ -79,14 +79,18 @@ abstract class HttpClientBase {
 
 /// Basic http client implementation
 class HttpClient extends HttpClientBase {
+  /// Creates a client sending requests through [client].
   ///
+  /// [client] defaults to a standard `http.Client`. Provide another one to
+  /// plug an alternative transport, for example a `MockClient` in tests.
   HttpClient({
     super.defaultHeaders,
     super.authInterceptor,
     super.persistentConnection = true,
-  });
+    http.Client? client,
+  }) : _client = client ?? http.Client();
 
-  final http.Client _client = http.Client();
+  final http.Client _client;
 
   static const DartLogger _logger = DartLogger(
     configuration: DartLoggerConfiguration(
