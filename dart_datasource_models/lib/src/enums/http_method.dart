@@ -13,7 +13,8 @@ enum HttpMethod {
   patch,
 
   /// DELETE
-  delete;
+  delete
+  ;
 
   /// Get [HttpMethod] from value's index
   static HttpMethod fromIndex(int index) {

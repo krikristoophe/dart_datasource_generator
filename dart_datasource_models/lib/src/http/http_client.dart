@@ -56,14 +56,14 @@ abstract class HttpClientBase {
     if (params.queryParams.isNotEmpty) {
       final List<String> queries = params.queryParams.entries
           .map(
-            (MapEntry<String, String> entry) => '${entry.key}=${entry.value}',
+            (entry) => '${entry.key}=${entry.value}',
           )
           .toList();
       query = queries.join('&');
       query = '?$query';
     }
 
-    params.routeParams.forEach((String key, String value) {
+    params.routeParams.forEach((key, value) {
       encodedPath = encodedPath.replaceAll(':$key', value);
     });
 
@@ -103,12 +103,11 @@ class HttpClient extends HttpClientBase {
     required String endpoint,
     required String path,
     required RequestParameters params,
-  }) =>
-      HttpClientBase.buildUri(
-        endpoint: endpoint,
-        path: path,
-        params: params,
-      );
+  }) => HttpClientBase.buildUri(
+    endpoint: endpoint,
+    path: path,
+    params: params,
+  );
 
   @override
   Future<HttpResponse> request({
@@ -168,9 +167,9 @@ class HttpClient extends HttpClientBase {
               (request as http.MultipartRequest).files.add(value);
             } else if (value is List) {
               value.asMap().forEach((i, v) {
-                (request as http.MultipartRequest)
-                    .fields
-                    .addAll({'$key[$i]': v.toString()});
+                (request as http.MultipartRequest).fields.addAll({
+                  '$key[$i]': v.toString(),
+                });
               });
             } else {
               (request as http.MultipartRequest).fields.addAll(

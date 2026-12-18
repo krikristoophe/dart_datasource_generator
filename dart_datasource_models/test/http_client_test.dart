@@ -1,5 +1,3 @@
-import 'dart:convert';
-
 import 'package:dart_datasource_models/dart_datasource_models.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -11,7 +9,7 @@ void main() {
       late http.BaseRequest received;
       late String receivedBody;
 
-      final MockClient mockClient = MockClient((http.Request request) async {
+      final MockClient mockClient = MockClient((request) async {
         received = request;
         receivedBody = request.body;
         return http.Response('{"ok":true}', 200);
