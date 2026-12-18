@@ -15,6 +15,8 @@ void main() {
         return http.Response('{"ok":true}', 200);
       });
 
+      final Map<String, dynamic> body = {'name': 'item', 'ignored': null};
+
       final HttpClient client = HttpClient(
         client: mockClient,
         defaultHeaders: const {'x-default': 'default'},
@@ -28,7 +30,7 @@ void main() {
           routeParams: const {'id': '42'},
           queryParams: const {'page': '2'},
           headers: const {'x-request': 'request'},
-          body: <String, dynamic>{'name': 'item', 'ignored': null},
+          body: body,
         ),
       );
 
