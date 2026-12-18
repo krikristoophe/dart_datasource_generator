@@ -14,7 +14,7 @@ export 'package:http_parser/http_parser.dart' show MediaType;
 /// Base definition of HttpClient used to make requests
 abstract class HttpClientBase {
   ///
-  const new({
+  const HttpClientBase({
     this.defaultHeaders = const {},
     this.authInterceptor,
     this.persistentConnection = true,
@@ -79,7 +79,7 @@ class HttpClient extends HttpClientBase {
   ///
   /// [client] defaults to a standard `http.Client`. Provide another one to
   /// plug an alternative transport, for example a `MockClient` in tests.
-  new({
+  HttpClient({
     super.defaultHeaders,
     super.authInterceptor,
     super.persistentConnection = true,

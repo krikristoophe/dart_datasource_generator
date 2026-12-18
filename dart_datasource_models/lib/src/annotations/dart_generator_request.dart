@@ -4,7 +4,7 @@ import 'package:dart_datasource_models/src/models/http_exception.dart';
 /// Annotation for http request generator
 class DartGeneratorRequest {
   ///
-  const new({
+  const DartGeneratorRequest({
     required this.path,
     required this.method,
     this.authenticate = false,

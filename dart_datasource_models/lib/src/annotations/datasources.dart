@@ -1,11 +1,11 @@
 /// Annotation for local datasource generation
 class DartGeneratorLocalDatasource {
   ///
-  const new();
+  const DartGeneratorLocalDatasource();
 }
 
 /// Annotation for remote datasource generation
 class DartGeneratorRemoteDatasource {
   ///
-  const new();
+  const DartGeneratorRemoteDatasource();
 }

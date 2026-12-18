@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 /// Definition of interceptor used to authenticate request
 abstract class AuthInterceptor {
   ///
-  const new();
+  const AuthInterceptor();
 
   /// Transform request with authentication data
   Future<T> authenticateRequest<T extends http.BaseRequest>(T request);
@@ -12,7 +12,7 @@ abstract class AuthInterceptor {
 /// Basic auth interceptor to authenticate with bearer token
 abstract class AuthorizationHeaderAuthInterceptor extends AuthInterceptor {
   ///
-  const new({this.prefix = ''});
+  const AuthorizationHeaderAuthInterceptor({this.prefix = ''});
 
   /// prefix of Authorisation header (Most of the time 'Bearer')
   final String prefix;

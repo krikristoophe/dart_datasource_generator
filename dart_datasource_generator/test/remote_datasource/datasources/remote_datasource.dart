@@ -5,9 +5,9 @@ part 'remote_datasource.ddg.dart';
 
 @immutable
 class Todo {
-  const new(this.id);
+  const Todo(this.id);
 
-  factory fromJson(Map<String, dynamic> json) {
+  factory Todo.fromJson(Map<String, dynamic> json) {
     return Todo(json['id'] as String);
   }
   final String id;
@@ -31,7 +31,7 @@ class Todo {
 
 @DartGeneratorRemoteDatasource()
 class RemoteDatasource with _$RemoteDatasource {
-  const new(this.environnement);
+  const RemoteDatasource(this.environnement);
 
   @override
   final EnvironnementAbstractClass environnement;

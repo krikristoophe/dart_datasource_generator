@@ -6,7 +6,7 @@ import 'package:source_gen/source_gen.dart';
 /// Extension of DartGeneratorRequest for use in generator
 class DartGeneratorRequestExtension extends DartGeneratorRequest {
   ///
-  new({
+  DartGeneratorRequestExtension({
     required super.path,
     required super.method,
     required super.authenticate,
@@ -16,7 +16,7 @@ class DartGeneratorRequestExtension extends DartGeneratorRequest {
   });
 
   /// Create [DartGeneratorRequestExtension] from DartObject [object]
-  factory fromDartObject(DartObject object) {
+  factory DartGeneratorRequestExtension.fromDartObject(DartObject object) {
     final ConstantReader r = ConstantReader(object);
 
     final String path = r.read('path').stringValue;

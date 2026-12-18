@@ -1,7 +1,7 @@
 /// Template to generate mixin
 class MixinTemplate {
   ///
-  const new({required this.name, this.implementation});
+  const MixinTemplate({required this.name, this.implementation});
 
   /// [name] of mixin
   final String name;

@@ -8,7 +8,7 @@ import 'package:recase/recase.dart';
 /// Template of request extension
 class RequestExtensionTemplate {
   ///
-  const new({
+  const RequestExtensionTemplate({
     required this.element,
     required this.datasourceName,
     required this.request,

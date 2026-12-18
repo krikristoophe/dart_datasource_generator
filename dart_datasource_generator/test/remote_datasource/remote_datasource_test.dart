@@ -10,7 +10,7 @@ import 'remote_datasource_test.mocks.dart';
 
 @GenerateNiceMocks([MockSpec<HttpClient>()])
 class Environnement extends EnvironnementAbstractClass {
-  const new({required super.apiEndpoint, required super.httpClient});
+  const Environnement({required super.apiEndpoint, required super.httpClient});
 }
 
 void main() {

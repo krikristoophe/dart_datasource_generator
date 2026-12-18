@@ -6,7 +6,7 @@ part 'request_parameters.freezed.dart';
 @Freezed()
 sealed class RequestParameters with _$RequestParameters {
   ///
-  const factory({
+  const factory RequestParameters({
     /// body sent to request
     @Default('') dynamic body,
 
