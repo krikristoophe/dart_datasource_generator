@@ -21,9 +21,9 @@ class RemoteDatasourceReporterGenerator
     final String datasourceName = element.name!;
     final String generatedChildrenElements =
         await _generateForAnnotatedChildren(
-      element.children,
-      datasourceName,
-    );
+          element.children,
+          datasourceName,
+        );
 
     final MixinTemplate template = MixinTemplate(
       name: element.name!,
@@ -59,19 +59,20 @@ $generatedChildrenElements
     Element element,
     String datasourceName,
   ) {
-    final Iterable<DartObject> annotations = const TypeChecker.typeNamed(
-      DartGeneratorRequest,
-    ).annotationsOf(
-      element,
-    );
+    final Iterable<DartObject> annotations =
+        const TypeChecker.typeNamed(
+          DartGeneratorRequest,
+        ).annotationsOf(
+          element,
+        );
 
     if (annotations.isNotEmpty) {
       final DartObject annotation = annotations.single;
 
       final DartGeneratorRequestExtension requestAnnotation =
           DartGeneratorRequestExtension.fromDartObject(
-        annotation,
-      );
+            annotation,
+          );
 
       return RequestExtensionTemplate(
         element: element,

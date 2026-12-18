@@ -60,10 +60,10 @@ class RemoteDatasource with _$RemoteDatasource {
     method: HttpMethod.get,
   )
   Future<Todo> getTodo(String todoId) => _getTodo(
-        RequestParameters(
-          routeParams: {'id': todoId},
-        ),
-      );
+    RequestParameters(
+      routeParams: {'id': todoId},
+    ),
+  );
 
   @DartGeneratorRequest(
     path: '/todos',
@@ -77,10 +77,10 @@ class RemoteDatasource with _$RemoteDatasource {
     authenticate: true,
   )
   Future<void> createTodo(Todo todo) => _createTodo(
-        RequestParameters(
-          body: todo.toJson(),
-        ),
-      );
+    RequestParameters(
+      body: todo.toJson(),
+    ),
+  );
 
   @DartGeneratorRequest(
     path: '/todos',

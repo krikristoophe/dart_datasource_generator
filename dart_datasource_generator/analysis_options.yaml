@@ -12,7 +12,6 @@ analyzer:
   exclude:
     - "**/*.ddg.dart"
     - "**/*.mocks.dart"
-    - example/**
 
 # For more information about the core and recommended set of lints, see
 # https://dart.dev/go/core-lints
