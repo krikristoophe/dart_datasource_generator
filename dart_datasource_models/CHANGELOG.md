@@ -42,3 +42,9 @@
 ## 1.0.2
 
 - Add generated files
+
+## 1.1.0
+
+- Add optional `client` parameter to `HttpClient` to inject a custom `http.Client`
+- Upgrade dependencies
+- Raise minimum Dart SDK to 3.14

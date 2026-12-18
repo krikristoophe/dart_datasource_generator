@@ -6,7 +6,8 @@ linter:
     rules:
         omit_local_variable_types: false
         cascade_invocations: false
-        one_member_abstracts: false
+        # Keep the classic constructor syntax so consumers' older analyzers can read it.
+        unnecessary_type_name_in_constructor: false
 # analyzer:
 #   exclude:
 #     - path/to/excluded/files/**

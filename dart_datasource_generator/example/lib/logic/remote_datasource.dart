@@ -9,10 +9,7 @@ class RemoteDatasource with _$RemoteDatasource {
   @override
   final EnvironnementAbstractClass environnement;
 
-  @DartGeneratorRequest(
-    path: '/todos',
-    method: HttpMethod.get,
-  )
+  @DartGeneratorRequest(path: '/todos', method: HttpMethod.get)
   Future<List<String>> getTodos() => _getTodos();
 }
 

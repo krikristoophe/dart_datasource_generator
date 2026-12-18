@@ -29,7 +29,5 @@ class DartGeneratorRequest {
   final bool log;
 
   /// custom map of HttpException to another custom Exception
-  final Object? Function(
-    HttpException exception,
-  )? mapException;
+  final Object? Function(HttpException exception)? mapException;
 }

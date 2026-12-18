@@ -13,9 +13,7 @@ class Todo {
   final String id;
 
   Map<String, dynamic> toJson() {
-    return {
-      'id': id,
-    };
+    return {'id': id};
   }
 
   @override
@@ -38,9 +36,7 @@ class RemoteDatasource with _$RemoteDatasource {
   @override
   final EnvironnementAbstractClass environnement;
 
-  static Object? _mapExceptions(
-    HttpException exception,
-  ) {
+  static Object? _mapExceptions(HttpException exception) {
     return exception.maybeWhen(
       internalServerError: (response) => UnimplementedError(),
       orElse: () => null,
@@ -55,20 +51,11 @@ class RemoteDatasource with _$RemoteDatasource {
   )
   Future<List<String>> getTodosIds() => _getTodosIds();
 
-  @DartGeneratorRequest(
-    path: '/todos/:id',
-    method: HttpMethod.get,
-  )
-  Future<Todo> getTodo(String todoId) => _getTodo(
-        RequestParameters(
-          routeParams: {'id': todoId},
-        ),
-      );
+  @DartGeneratorRequest(path: '/todos/:id', method: HttpMethod.get)
+  Future<Todo> getTodo(String todoId) =>
+      _getTodo(RequestParameters(routeParams: {'id': todoId}));
 
-  @DartGeneratorRequest(
-    path: '/todos',
-    method: HttpMethod.get,
-  )
+  @DartGeneratorRequest(path: '/todos', method: HttpMethod.get)
   Future<List<Todo>> getTodos() => _getTodos();
 
   @DartGeneratorRequest(
@@ -76,11 +63,8 @@ class RemoteDatasource with _$RemoteDatasource {
     method: HttpMethod.post,
     authenticate: true,
   )
-  Future<void> createTodo(Todo todo) => _createTodo(
-        RequestParameters(
-          body: todo.toJson(),
-        ),
-      );
+  Future<void> createTodo(Todo todo) =>
+      _createTodo(RequestParameters(body: todo.toJson()));
 
   @DartGeneratorRequest(
     path: '/todos',

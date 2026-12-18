@@ -61,7 +61,8 @@ return int.parse(responseBody);
       if (listType.isPrimitive) {
         returnStatement = 'return body.cast<$listType>();';
       } else {
-        returnStatement = '''
+        returnStatement =
+            '''
 return body
   .cast<Map<String, dynamic>>()
   .map((Map<String, dynamic> item) => $listType.fromJson(item))
@@ -69,7 +70,8 @@ return body
 ''';
       }
 
-      processResponse = '''
+      processResponse =
+          '''
 final List<dynamic> body = json.decode(responseBody) as List<dynamic>;
 $returnStatement
 ''';
@@ -77,7 +79,8 @@ $returnStatement
       processResponse = '';
       isResponseUsed = false;
     } else {
-      processResponse = '''
+      processResponse =
+          '''
 final Map<String, dynamic> body = json.decode(responseBody) as Map<String, dynamic>;
 
 return $returnType.fromJson(body);
@@ -87,7 +90,8 @@ return $returnType.fromJson(body);
     late final String readBody;
 
     if (request.readJsonKey != null) {
-      readBody = '''
+      readBody =
+          '''
 final Map<String, dynamic> bodyMap = json.decode(response.body) as Map<String, dynamic>;
 final String responseBody = json.encode(bodyMap[r'${request.readJsonKey}']);
 ''';
@@ -103,7 +107,8 @@ final String responseBody = response.body;
 
     if (request.mapExceptionName != null) {
       isExceptionUsed = true;
-      mapException = '''
+      mapException =
+          '''
 final Object? exception = ${request.mapExceptionName}.call(e);
 if (exception != null) {
   throw exception;

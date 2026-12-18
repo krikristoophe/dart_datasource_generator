@@ -31,13 +31,15 @@ class DartGeneratorRequestExtension extends DartGeneratorRequest {
 
     final ConstantReader readJsonKeyReader = r.read('readJsonKey');
 
-    final String? readJsonKey =
-        readJsonKeyReader.isNull ? null : readJsonKeyReader.stringValue;
+    final String? readJsonKey = readJsonKeyReader.isNull
+        ? null
+        : readJsonKeyReader.stringValue;
 
     final DartObject? mapExceptionObject = object.getField('mapException');
 
-    final String? mapException =
-        mapExceptionObject?.toFunctionValue()?.qualifiedName;
+    final String? mapException = mapExceptionObject
+        ?.toFunctionValue()
+        ?.qualifiedName;
 
     return DartGeneratorRequestExtension(
       path: path,

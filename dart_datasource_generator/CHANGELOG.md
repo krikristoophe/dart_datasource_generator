@@ -33,3 +33,10 @@
 ## 1.0.2
 
 - Upgrade dependencies
+
+## 1.1.0
+
+- Support analyzer 8.4 to 14, build 4 to 5 and source_gen 4
+- Depend on `dart_datasource_models` ^1.1.0
+- Move `mockito` to dev dependencies
+- Raise minimum Dart SDK to 3.14

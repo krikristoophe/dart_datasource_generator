@@ -10,10 +10,7 @@ import 'remote_datasource_test.mocks.dart';
 
 @GenerateNiceMocks([MockSpec<HttpClient>()])
 class Environnement extends EnvironnementAbstractClass {
-  const Environnement({
-    required super.apiEndpoint,
-    required super.httpClient,
-  });
+  const Environnement({required super.apiEndpoint, required super.httpClient});
 }
 
 void main() {
@@ -36,7 +33,7 @@ void main() {
           log: false,
         ),
       ).thenAnswer(
-        (_) => Future.value(
+        (_) => Future.syncValue(
           HttpResponse.fromBody(
             statusCode: 200,
             body: '["todo1", "todo2"]',
@@ -65,13 +62,11 @@ void main() {
           path: '/todos/:id',
           endpoint: apiEndpoint,
           requestParameters: const RequestParameters(
-            routeParams: {
-              'id': 'todoId',
-            },
+            routeParams: {'id': 'todoId'},
           ),
         ),
       ).thenAnswer(
-        (_) => Future.value(
+        (_) => Future.syncValue(
           HttpResponse.fromBody(
             statusCode: 200,
             body: '{"id": "todoId"}',
@@ -102,7 +97,7 @@ void main() {
           requestParameters: const RequestParameters(),
         ),
       ).thenAnswer(
-        (_) => Future.value(
+        (_) => Future.syncValue(
           HttpResponse.fromBody(
             statusCode: 200,
             body: '[{"id": "todoId1"}, {"id": "todoId2"}]',
@@ -133,7 +128,7 @@ void main() {
           requestParameters: const RequestParameters(),
         ),
       ).thenAnswer(
-        (_) => Future.value(
+        (_) => Future.syncValue(
           HttpResponse.fromBody(
             statusCode: 200,
             body: '{"todos": [{"id": "todoId1"}, {"id": "todoId2"}]}',
@@ -165,7 +160,7 @@ void main() {
             requestParameters: const RequestParameters(),
           ),
         ).thenAnswer(
-          (_) => Future.value(
+          (_) => Future.syncValue(
             HttpResponse(
               statusCode: 200,
               body: '{"id": "todoId"}',
@@ -197,7 +192,7 @@ void main() {
             requestParameters: const RequestParameters(),
           ),
         ).thenAnswer(
-          (_) => Future.value(
+          (_) => Future.syncValue(
             HttpResponse.fromBody(
               statusCode: 200,
               body: '{"count": 5}',
@@ -231,20 +226,13 @@ void main() {
         ),
       ).thenThrow(
         HttpException.internalServerError(
-          HttpResponse.fromBody(
-            statusCode: 500,
-            body: '',
-            headers: {},
-          ),
+          HttpResponse.fromBody(statusCode: 500, body: '', headers: {}),
         ),
       );
 
       final RemoteDatasource datasource = RemoteDatasource(env);
 
-      expect(
-        datasource.getTodosIds(),
-        throwsA(isA<UnimplementedError>()),
-      );
+      expect(datasource.getTodosIds(), throwsA(isA<UnimplementedError>()));
     });
   });
 }

@@ -12,9 +12,7 @@ abstract class AuthInterceptor {
 /// Basic auth interceptor to authenticate with bearer token
 abstract class AuthorizationHeaderAuthInterceptor extends AuthInterceptor {
   ///
-  const AuthorizationHeaderAuthInterceptor({
-    this.prefix = '',
-  });
+  const AuthorizationHeaderAuthInterceptor({this.prefix = ''});
 
   /// prefix of Authorisation header (Most of the time 'Bearer')
   final String prefix;

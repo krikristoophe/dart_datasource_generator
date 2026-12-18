@@ -31,9 +31,7 @@ void main() {
 
       test('one route params', () {
         const RequestParameters params = RequestParameters(
-          routeParams: {
-            'id': 'randomId',
-          },
+          routeParams: {'id': 'randomId'},
         );
 
         final Uri uri = HttpClientBase.buildUri(
@@ -47,10 +45,7 @@ void main() {
 
       test('multiple route params', () {
         const RequestParameters params = RequestParameters(
-          routeParams: {
-            'id': 'randomId',
-            'secondId': 'secondRandomId',
-          },
+          routeParams: {'id': 'randomId', 'secondId': 'secondRandomId'},
         );
 
         final Uri uri = HttpClientBase.buildUri(
@@ -76,9 +71,7 @@ void main() {
 
       test('one query param', () {
         const RequestParameters params = RequestParameters(
-          queryParams: {
-            'param_1': 'value_1',
-          },
+          queryParams: {'param_1': 'value_1'},
         );
 
         final Uri uri = HttpClientBase.buildUri(
@@ -92,10 +85,7 @@ void main() {
 
       test('multiple query params', () {
         const RequestParameters params = RequestParameters(
-          queryParams: {
-            'param_1': 'value_1',
-            'param_2': 'value_2',
-          },
+          queryParams: {'param_1': 'value_1', 'param_2': 'value_2'},
         );
 
         final Uri uri = HttpClientBase.buildUri(
