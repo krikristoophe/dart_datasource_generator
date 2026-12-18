@@ -18,9 +18,5 @@ extension ExecutableElementExtension on ExecutableElement {
     }
 
     return name ?? '<unnamed>';
-
-    // throw UnsupportedError(
-    //   'Not sure how to support typeof $runtimeType',
-    // );
   }
 }
